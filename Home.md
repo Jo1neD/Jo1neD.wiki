@@ -3,4 +3,4 @@ Aqui podrás encontrar todas la secciones para poder implementar tu proyecto de 
 
 ##indice de navegación
 
-[Explicación del proyecto](/README.md)
+[Explicación del proyecto](https://Jo1ned/Jo1ned/README.md)
